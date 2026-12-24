@@ -2,8 +2,6 @@
 
 Práctica de **Fundamentos de Ciencia de Datos**, materia de la Tecnicatura Universitaria en Inteligencia Artificial (TUIA, FCEIA, UNR).
 
-Los primeros ejercicios son guiados, con ayuda de un tutor de IA.
-
 ## Contenido
 
 | Notebook | Dataset | Temas |
