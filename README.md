@@ -7,6 +7,7 @@ Práctica de **Fundamentos de Ciencia de Datos**, materia de la Tecnicatura Univ
 | Notebook | Dataset | Temas |
 |---|---|---|
 | [unidad-2.ipynb](unidad-2.ipynb) | Un año de sismos de magnitud 4.5 o más (USGS) | Inspección, limpieza, valores atípicos, faltantes, filtros y fechas con pandas |
+| [unidad-2-autos.ipynb](unidad-2-autos.ipynb) | Autos usados (simulado) | Separador del CSV, filas vacías, división de columnas, tipos, duplicados, filtros y conteos con pandas |
 
 ## Cómo ejecutarlo
 
